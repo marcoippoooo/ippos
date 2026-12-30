@@ -70,3 +70,12 @@ git add README.md
 git commit -m "docs: add comprehensive project README"
 git push origin main
 La tua pagina GitHub mostrerà subito la panoramica completa, i badge e la guida al download per i file .dmg
+
+```
+## Autori e Contributi 
+
+Questo progetto è stato sviluppato in collaborazione:
+
+- **Marco Ippolito** ([@marcoippoooo](https://github.com/marcoippoooo))
+
+- **Mattia Ippolito** ([@mattiuccioippolito-gif](https://github.com/mattiuccioippolito-gif)) 
